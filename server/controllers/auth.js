@@ -14,6 +14,7 @@ export const register = async (req, res) => {
       friends,
       location,
       occupation,
+      
     } = req.body;
 
     const salt = await bcrypt.genSalt();
